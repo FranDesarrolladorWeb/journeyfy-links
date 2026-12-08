@@ -38,7 +38,7 @@
 <body>
 <main>
   <h1>Privacy Policy</h1>
-  <p class="muted">Journeyfy for iPhone and Android · Last updated 16 November 2026</p>
+  <p class="muted">Journeyfy for iPhone and Android · Last updated 8 December 2026</p>
   <div class="ramp"></div>
 
   <p>Journeyfy helps a group plan a trip together: the plan, the places, bookings, shared expenses,
@@ -90,8 +90,17 @@
       your group who's who.</li>
     <li><strong>What you add to a trip:</strong> the trip itself (name, description, destination and dates), the
       day-by-day plan, places on the map, bookings (including confirmation codes and any ticket or document you
-      attach), expenses and who owes what, polls and votes, checklists, chat messages, reactions and stickers, and
-      photos and videos. To share them with the trip's members.</li>
+      attach), expenses and who owes what (with a receipt photo, if you keep one), polls and votes, checklists, chat
+      messages, reactions and stickers, photos and videos, and trip diary entries. To share them with the trip's members.</li>
+    <li><strong>Your trip diary (iPhone):</strong> the app looks at the day's photos on your phone and groups them
+      into stops. Only the entries and photos you confirm are uploaded. A stop's position is optional and kept only
+      to about 1 km.</li>
+    <li><strong>Booking emails you forward:</strong> you can forward a booking confirmation to your own Journeyfy
+      address. We keep the sender, the subject and the text (never attachments) for up to 30 days, only for you,
+      so you can add the booking to a trip or discard it.</li>
+    <li><strong>Public transport directions (iPhone):</strong> when you ask for them, our server sends your starting
+      point and destination to our route provider and keeps the answer for about ten minutes. We count how many
+      routes each account asks for per day.</li>
     <li><strong>Payment usernames you choose to add</strong> (a PayPal.me or Revolut username), so the people you
       travel with can pay you back. Journeyfy handles no money and never asks for card or bank details.</li>
     <li><strong>Reports and blocks:</strong> what you report (the message or trip, and who posted it) and the
@@ -112,10 +121,11 @@
       typed, and we've told our crash-reporting service not to store IP addresses. To find and fix bugs.</li>
   </ul>
   <p>Photos are re-saved by the app before they're uploaded, and videos are made smaller without their details,
-  which leaves out the location your camera may have stored in them. A receipt you photograph to fill in an expense is read on your phone and never uploaded or kept. (On Android, videos can be watched but not
+  which leaves out the location your camera may have stored in them. A receipt you photograph to fill in an expense is read on your phone; on iPhone it's uploaded and kept with the expense only if you leave it attached. (On Android, videos can be watched but not
   added yet.)</p>
-  <p>The app doesn't collect your location. On iPhone and Android it can show where you are on the trip map if you allow it;
-  that stays on your phone. Places you pin on a trip are saved with their position, as part of the trip.</p>
+  <p>The app doesn't track your location. If you allow it, it shows where you are on the trip map and guides you to a
+  place, on your phone. Your position leaves the phone only to get directions you ask for (from Apple, or from our
+  public transport provider). On iPhone, you can choose to share your arrival time in the trip chat. Places you pin on a trip are saved with their position, as part of the trip.</p>
   <p>Journeyfy has no analytics, advertising or tracking code: apart from the crash reports above, it doesn't
   record what you do in the app. Apple and Google may also show us crash reports and download statistics from
   people who chose to share them with app developers in their phone's settings; these don't tell us who you
@@ -145,7 +155,12 @@
       Journeyfy users can see in Discover its destination, description, length and month (never the exact dates),
       the day-by-day plan, the places and the photos nobody made private, with the organizer's name and profile
       photo. They can copy its plan and places into a trip of their own. Its chat, expenses, polls, bookings and
-      members are never shown.</li>
+      members are never shown. A trip listed in Discover also has a web page anyone with its link can open, showing
+      the same things.</li>
+    <li><strong>Follow-me links:</strong> a trip member can create a read-only web link for family or friends. Anyone
+      with it sees the trip's name, place and dates, today's plan, and the diary entries with their photos and the
+      author's first name. No live location, chat, money or bookings. It can be revoked at any time, and stops
+      working a week after the trip ends.</li>
     <li><strong>The services that run Journeyfy for us</strong> (below), only to provide it.</li>
     <li><strong>Authorities</strong>, only when the law requires us to.</li>
   </ul>
@@ -160,7 +175,10 @@
     <tbody>
     <tr><td>Supabase</td><td>Database, sign-in, file storage, our server functions</td><td>Everything above, stored in the EU (Ireland)</td></tr>
     <tr><td>Brevo (Sendinblue SAS)</td><td>Sending sign-up confirmations and password-reset codes</td><td>Your email address and the email we send you</td></tr>
-    <tr><td>GitHub</td><td>Nightly backups of the database; hosting this website and the invite page</td><td>Each night, a copy of the database, sent over an encrypted connection to a GitHub machine that encrypts it there and keeps only the encrypted copy, for 14 days; your IP address when you open these pages</td></tr>
+    <tr><td>GitHub</td><td>Hosting this website and the invite page</td><td>Your IP address when you open these pages</td></tr>
+    <tr><td>Hetzner and Apple iCloud</td><td>Hosting journeyfy.net and keeping copies of the nightly database backup</td><td>Backups encrypted before they're sent; your IP address when you open journeyfy.net</td></tr>
+    <tr><td>Cloudflare</td><td>Protecting journeyfy.net and receiving the booking emails you forward</td><td>Your IP address on journeyfy.net, and the emails you forward, passed straight to our server</td></tr>
+    <tr><td>HERE Technologies</td><td>Public transport directions on iPhone</td><td>The starting point, destination and time, sent by our server, never who you are</td></tr>
     <tr><td>Apple</td><td>Sign in with Apple, notifications to iPhones, the map and place search on iPhone</td><td>Your Apple sign-in, your phone's notification token and the notifications we send, what you search for on the map</td></tr>
     <tr><td>Sentry (Functional Software, Inc.)</td><td>Crash and error reports</td><td>The crash reports described above, stored in the EU (Frankfurt, Germany), without IP addresses</td></tr>
     <tr><td>Google (Firebase Cloud Messaging)</td><td>Notifications to Android phones</td><td>Your phone's notification token and the notifications we send</td></tr>
@@ -176,7 +194,7 @@
   Google Play) open those services, under their own privacy policies.</p>
 
   <h2 id="transfers">Transfers outside the EU</h2>
-  <p>Your data is stored in the EU. Supabase, GitHub, Apple, Google and Sentry are based in the United States
+  <p>Your data is stored in the EU. Supabase, GitHub, Apple, Google, Cloudflare and Sentry are based in the United States
   (Brevo, which sends our emails, is in France, in the EU); they may reach or process data from there, for example for support or security.
   The free map, place-search and exchange-rate services may answer from servers outside the EU; they only see your
   request and your IP address.</p>
@@ -196,12 +214,13 @@
     <li><strong>Your account and profile:</strong> until you delete your account.</li>
     <li><strong>A trip and everything in it:</strong> while the trip exists. When its organizer deletes it, its
       content, photos, videos and tickets are deleted too.</li>
+    <li><strong>Forwarded booking emails:</strong> at most 30 days.</li>
     <li><strong>Flight answers:</strong> about six hours. They hold no personal data.</li>
     <li><strong>Reports:</strong> as long as needed to deal with them and with repeated abuse, and at most 12 months.</li>
     <li><strong>Technical logs</strong> kept by Supabase: about a day.</li>
     <li><strong>Crash reports:</strong> at most 90 days.</li>
     <li><strong>Backups:</strong> the database is backed up every night, encrypted, and each backup is kept for
-      14 days. Something deleted, including a deleted account, disappears from the backups within 14 days.
+      up to 60 days. Something deleted, including a deleted account, disappears from the backups within 60 days.
       Photos, videos and tickets are copied separately, about once a week, into an encrypted archive we keep
       offline; each copy is kept for up to 4 weeks, so a deleted photo is gone from them within 4 weeks.</li>
   </ul>
@@ -247,7 +266,7 @@
       delete your account.</li>
     <li><strong>Reports</strong> you sent, or that were made about you: at most 12 months.</li>
     <li><strong>Other people's block lists</strong> keep your name, so their blocks keep working.</li>
-    <li><strong>Backups:</strong> up to 14 days for the database, up to 4 weeks for photos, videos and tickets.
+    <li><strong>Backups:</strong> up to 60 days for the database, up to 4 weeks for photos, videos and tickets.
       <strong>Technical logs:</strong> about a day.</li>
     <li><strong>If you used the iCloud version (1.0.9 or earlier):</strong> the old copy of your data in iCloud,
       until 9 February 2027, or sooner if you ask us (see below).</li>
